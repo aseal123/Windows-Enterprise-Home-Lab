@@ -1,0 +1,33 @@
+# Never commit VM files or installers
+*.iso
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.vmem
+*.vmss
+*.nvram
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.log
+
+# Never commit secrets or device data
+*.kdbx
+*password*
+*secret*
+pfsense-config*.xml
+config-*.xml
+autopilot*.csv
+*.pfx
+*.pem
+*.key
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Old 8 VM diagram (out of date, kept locally only)
+screenshots/01-vmware/Homelab Network Diagram.JPG
